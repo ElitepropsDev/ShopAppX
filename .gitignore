@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+
+# Secrets / keys
+*.env
+index.js
